@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36018734/README.md)
+[README.md](https://github.com/user-attachments/files/36018789/README.md)
 # PhishGuard AI — Malicious URL Classification
 
 A machine learning project that classifies URLs into four classes (**benign, phishing, defacement, malware**) using only the URL text. It never visits or opens a URL. The project compares three classifiers and includes an error analysis showing what the best model actually learned. The analysis covers its weaknesses as well as its strengths.
